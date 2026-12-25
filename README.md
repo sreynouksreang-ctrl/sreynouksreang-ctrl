@@ -9,7 +9,7 @@ I'm a ICT student in foundation year at CADT, Phnom Penh.
       -I learned why personal information should be protected when using AI.
       -I learned that AI can sometimes generate incorrect or misleading information.
       -I learned how to write clear and effective prompts for AI tools.
--->
+
 ## Tool I used 
 - Zotero: saved and cited source
 - Chatgpt & Gemini: for research and generate
