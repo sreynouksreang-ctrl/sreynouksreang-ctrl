@@ -3,7 +3,7 @@
 ## About me
 I'm a ICT student in foundation year at CADT, Phnom Penh.
 ## What I learned
--How to verify AI output
+  **How to verify AI output**
       -I learned to helps people find, evaluate, understand, and share information online.
       -I learned to respect copyright and other people's intellectual property.
       -I learned why personal information should be protected when using AI.
